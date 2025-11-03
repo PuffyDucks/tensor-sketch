@@ -3,7 +3,7 @@
 all:
 	@echo "Compiling with Icarus Verilog"
 	@rm -f simv
-	iverilog -g2012 -o simv tb_count_sketch.sv count_sketch.sv hash_int.sv
+	iverilog -g2012 -o simv src/*.sv
 	vvp simv
 
 clean:
